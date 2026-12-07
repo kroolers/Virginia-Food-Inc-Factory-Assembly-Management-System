@@ -9,6 +9,8 @@ internal class Program
 {
     internal static void Main(string[] args)
     {
+        FileHandling.CreateAndCheckFolders();
+        
         List<AdminAccount> admins = FileHandling.AdminAccountsReader();
 
         if (admins.FindIndex(x => x.Username == "admin") == -1)
